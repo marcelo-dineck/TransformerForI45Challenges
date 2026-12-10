@@ -1,0 +1,3292 @@
+[
+  {
+    "id": 1,
+    "text": "Companies are vulnerable to data loss due to cyber-attacks and blackmailers.",
+    "labels": [
+      "Cyber-security and Data Protection (TEC_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 2,
+    "text": "Industrial espionage",
+    "labels": [
+      "Cyber-security and Data Protection (TEC_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 3,
+    "text": "Lack of proper cybersecurity updates",
+    "labels": [
+      "Cyber-security and Data Protection (TEC_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 4,
+    "text": "Concerns around lack of control over your company’s intellectual property",
+    "labels": [
+      "Lack of Intellectual Property Protection (TEC_C01_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 5,
+    "text": "Fear of sharing the Digital Twin across multiple application systems involving diverse stakeholders",
+    "labels": [
+      "Data Sharing Across Systems and Stakeholders (TEC_C01_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 6,
+    "text": "Lack of high-performance real-time communication systems",
+    "labels": [
+      "Lack of High-performance Real-time Communication Systems (TEC_C02_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 7,
+    "text": "Complexity in ensuring the correct timeliness of data",
+    "labels": [
+      "Lack of High-performance Real-time Communication Systems (TEC_C02_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.07692307692307693,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 8,
+    "text": "Difficulties in real-time data exchange",
+    "labels": [
+      "Lack of High-performance Real-time Communication Systems (TEC_C02_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 9,
+    "text": "Difficulty in developing real-time linkage of smart factory and physical production",
+    "labels": [
+      "Lack of High-performance Real-time Communication Systems (TEC_C02_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 10,
+    "text": "Real-time link of physical production and digital factory",
+    "labels": [
+      "Lack of High-performance Real-time Communication Systems (TEC_C02_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 11,
+    "text": "Weak Internet-enabled connections and high latency problems",
+    "labels": [
+      "Inadequate Internet Connectivity and Latency Conditions (TEC_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 12,
+    "text": "Lack of Internet coverage and IT facilities",
+    "labels": [
+      "Inadequate Internet Connectivity and Latency Conditions (TEC_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 13,
+    "text": "Unstable connectivity",
+    "labels": [
+      "Inadequate Internet Connectivity and Latency Conditions (TEC_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 14,
+    "text": "Poor broadband, low-speed internet and signal interference",
+    "labels": [
+      "Inadequate Internet Connectivity and Latency Conditions (TEC_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 15,
+    "text": "There are challenges in terms of infrastructure and data acquisition",
+    "labels": [
+      "Lack of Structured Data Models, Data Collection, and Storage Capabilities (TEC_C03_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 16,
+    "text": "Quality of data transmission and storage",
+    "labels": [
+      "Lack of Structured Data Models, Data Collection, and Storage Capabilities (TEC_C03_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 17,
+    "text": "Difficulties in data collection and storage",
+    "labels": [
+      "Lack of Structured Data Models, Data Collection, and Storage Capabilities (TEC_C03_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 18,
+    "text": "Complexity to Manage Big Data",
+    "labels": [
+      "Complexity in Data Management and Utilization (TEC_C03_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 19,
+    "text": "Handling large volumes of data generated by manufacturing processes",
+    "labels": [
+      "Complexity in Data Management and Utilization (TEC_C03_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 20,
+    "text": "Voluminous data are captured in different formats; therefore, analytics is required to analyze data and to retrieve information as per user-readiness",
+    "labels": [
+      "Lack of Structured Data Models, Data Collection, and Storage Capabilities (TEC_C03_CH01"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 21,
+    "text": "Data integrity issues represent technological risks in I4.0 systems",
+    "labels": [
+      "Inadequate Data Quality, Integrity, and Accuracy (TEC_C03_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 22,
+    "text": "Poor data quality",
+    "labels": [
+      "Inadequate Data Quality, Integrity, and Accuracy (TEC_C03_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 23,
+    "text": "Raw data from IoT devices suffer from low-quality issues… leading to inaccurate analytics.",
+    "labels": [
+      "Inadequate Data Quality, Integrity, and Accuracy (TEC_C03_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 24,
+    "text": "Lack of reliable data and information",
+    "labels": [
+      "Inadequate Data Quality, Integrity, and Accuracy (TEC_C03_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 25,
+    "text": "The need for large amounts of storage capacity",
+    "labels": [
+      "Limitations in Data Storage Capacity and Scalability (TEC_C03_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 26,
+    "text": "Managing the large amount of data generated from different sensors and departments",
+    "labels": [
+      "Limitations in Data Storage Capacity and Scalability (TEC_C03_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 27,
+    "text": "Increase in data volume and complexity",
+    "labels": [
+      "Limitations in Data Storage Capacity and Scalability (TEC_C03_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 28,
+    "text": "Limited information about infrastructure",
+    "labels": [
+      "Lack of Adequate Information Technology (IT) Infrastructure (TEC_C04_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 29,
+    "text": "Lack of infrastructure accessibility",
+    "labels": [
+      "Lack of Adequate Information Technology (IT) Infrastructure (TEC_C04_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 30,
+    "text": "Poor IT infrastructure",
+    "labels": [
+      "Lack of Adequate Information Technology (IT) Infrastructure (TEC_C04_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 31,
+    "text": "Legacy system integration issues",
+    "labels": [
+      "Limitations in Adapting Legacy Equipment and Outdated Technologies (TEC_C04_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 32,
+    "text": "Retrofitting",
+    "labels": [
+      "Limitations in Adapting Legacy Equipment and Outdated Technologies (TEC_C04_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 33,
+    "text": "Much equipment, sensors, and a network structure are required to support it",
+    "labels": [
+      "Limitations in Supporting and Maintaining Systems (TEC_C04_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 34,
+    "text": "Difficulty in supporting and maintaining systems",
+    "labels": [
+      "Limitations in Supporting and Maintaining Systems (TEC_C04_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 35,
+    "text": "Complexity in virtualizing, updating, and predicting complex systems",
+    "labels": [
+      "Complexity in Virtualizing, Updating, and Adapting Advanced Systems (TEC_C04_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 36,
+    "text": "Ensuring the synchronization between virtual and real shop floor entities",
+    "labels": [
+      "Complexity in Virtualizing, Updating, and Adapting Advanced Systems (TEC_C04_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 37,
+    "text": "Virtualization of the automation system",
+    "labels": [
+      "Complexity in Virtualizing, Updating, and Adapting Advanced Systems (TEC_C04_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 38,
+    "text": "Migration of virtual machines... with real-time monitoring and decentralized production.",
+    "labels": [
+      "Complexity in Virtualizing, Updating, and Adapting Advanced Systems (TEC_C04_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 39,
+    "text": "not feasible in terms of scalability",
+    "labels": [
+      "Limitations in Adopting Scalable and Future-ready Systems (TEC_C04_CH05)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 40,
+    "text": "Modularization and servification",
+    "labels": [
+      "Limitations in Adopting Scalable and Future-ready Systems (TEC_C04_CH05)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.1111111111111111,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 41,
+    "text": "Uncertainty about future digital standards",
+    "labels": [
+      "Limitations in Adopting Scalable and Future-ready Systems (TEC_C04_CH05)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 42,
+    "text": "Difficulty managing the complexity of SoS (System of Systems)",
+    "labels": [
+      "Complexity in Adopting and Operating Advanced Technologies (TEC_C04_CH06)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.25,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 43,
+    "text": "Translating this ontology into a VR/AR application can be complicated",
+    "labels": [
+      "Complexity in Adopting and Operating Advanced Technologies (TEC_C04_CH06)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.16666666666666666,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 44,
+    "text": "Managing system complexity",
+    "labels": [
+      "Complexity in Adopting and Operating Advanced Technologies (TEC_C04_CH06)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.16666666666666666,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 45,
+    "text": "Lack of maturity and reliability of the technology",
+    "labels": [
+      "Limitations in the Reliability and Robustness of Technologies (TEC_C04_CH07)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 46,
+    "text": "Lack of reliability and robustness",
+    "labels": [
+      "Limitations in the Reliability and Robustness of Technologies (TEC_C04_CH07)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 47,
+    "text": "Lack of trust in the technology can also be a barrier to digitalization",
+    "labels": [
+      "Limitations in the Reliability and Robustness of Technologies (TEC_C04_CH07)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 48,
+    "text": "Choosing scalable platforms that can support future integration is key to ensuring flexibility",
+    "labels": [
+      "Lack of Flexibility, Modularity, and Resilience (TEC_C04_CH08)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.05263157894736842,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 49,
+    "text": "Lack of high computation capability and computationally fast models",
+    "labels": [
+      "Limitations in Computation Capability and Processing Performance (TEC_C04_CH09)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 50,
+    "text": "Edge computing is limited by its capacity for storage and processing power, requiring optimization techniques",
+    "labels": [
+      "Limitations in Computation Capability and Processing Performance (TEC_C04_CH09)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 51,
+    "text": "Problem in integration of technology platforms",
+    "labels": [
+      "Interoperability Difficulties Across Systems, Platforms, and Architectures (TEC_C05_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 52,
+    "text": "Compatibility between systems",
+    "labels": [
+      "Interoperability Difficulties Across Systems, Platforms, and Architectures (TEC_C05_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 53,
+    "text": "Integration difficulties between cyber-physical components",
+    "labels": [
+      "Lack of Interaction Systems between Physical and Virtual Environments (TEC_C05_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 54,
+    "text": "Integration of physical systems with cyber systems",
+    "labels": [
+      "Lack of Interaction Systems between Physical and Virtual Environments (TEC_C05_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 55,
+    "text": "Diversity of machines and systems",
+    "labels": [
+      "Limitations in Managing Diverse Machines and Systems (TEC_C05_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 56,
+    "text": "Particularity of each machine",
+    "labels": [
+      "Limitations in Managing Diverse Machines and Systems (TEC_C05_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 57,
+    "text": "Lack of standards and reference architectures",
+    "labels": [
+      "Lack of Standards and Protocols (TEC_C05_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 58,
+    "text": "Lack of standards and protocols",
+    "labels": [
+      "Lack of Standards and Protocols (TEC_C05_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 59,
+    "text": "Absence of standardisation and guidelines",
+    "labels": [
+      "Lack of Standards and Protocols (TEC_C05_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 60,
+    "text": "Low maturity level of technology",
+    "labels": [
+      "Inadequate Maturity Level of Emerging Technologies (TEC_C05_CH05)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 61,
+    "text": "Low maturity level of preferred technology",
+    "labels": [
+      "Inadequate Maturity Level of Emerging Technologies (TEC_C05_CH05)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 62,
+    "text": "Technology is not mature enough to allow smooth integration",
+    "labels": [
+      "Inadequate Maturity Level of Emerging Technologies (TEC_C05_CH05)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 63,
+    "text": "Lack of leadership and management support",
+    "labels": [
+      "Lack of Leadership, Management Support, and Strategic Vision (ORG_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 64,
+    "text": "Lack of leadership and top management commitment",
+    "labels": [
+      "Lack of Leadership, Management Support, and Strategic Vision (ORG_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 65,
+    "text": "Poor leadership style of top management",
+    "labels": [
+      "Lack of Leadership, Management Support, and Strategic Vision (ORG_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 66,
+    "text": "Lack of stakeholder participation",
+    "labels": [
+      "Lack of Stakeholder Participation and Multi-actor Engagement (ORG_C01_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 67,
+    "text": "Insufficient stakeholder involvement",
+    "labels": [
+      "Lack of Stakeholder Participation and Multi-actor Engagement (ORG_C01_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 68,
+    "text": "Ensuring safe working environments",
+    "labels": [
+      "Need to Adapt the Work Environment to Ensure Safety (ORG_C01_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 69,
+    "text": "Design and ergonomic and safety assessments of the manual and robotic workstations",
+    "labels": [
+      "Need to Adapt the Work Environment to Ensure Safety (ORG_C01_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 70,
+    "text": "High risk of hazards",
+    "labels": [
+      "Need to Adapt the Work Environment to Ensure Safety (ORG_C01_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 71,
+    "text": "Lack of a safe and healthy work environment for employees.",
+    "labels": [
+      "Need to Adapt the Work Environment to Ensure Safety (ORG_C01_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 72,
+    "text": "Weak IT infrastructure and other facilities",
+    "labels": [
+      "Lack of Internal Organizational Information Technology (IT) (ORG_C01_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.16666666666666666,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 73,
+    "text": "Lack of IT and organizational infrastructure",
+    "labels": [
+      "Lack of Internal Organizational Information Technology (IT) (ORG_C01_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 74,
+    "text": "Underdeveloped IT infrastructure",
+    "labels": [
+      "Lack of Internal Organizational Information Technology (IT) (ORG_C01_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.25,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 75,
+    "text": "Lack of physical and IT infrastructure",
+    "labels": [
+      "Lack of Internal Organizational Information Technology (IT) (ORG_C01_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 76,
+    "text": "Division of responsibility, ownership, and risk",
+    "labels": [
+      "Difficulty in Managing Changes to Roles, Structures, and Responsibilities (ORG_C01_CH05)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 77,
+    "text": "Changes in business models and interaction",
+    "labels": [
+      "Difficulty in Managing Changes to Roles, Structures, and Responsibilities (ORG_C01_CH05)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.2,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 78,
+    "text": "Digitalization... changes in roles, structures, and responsibilities",
+    "labels": [
+      "Difficulty in Managing Changes to Roles, Structures, and Responsibilities (ORG_C01_CH05)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.16666666666666666,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 79,
+    "text": "Improvement initiatives can be limited to incremental and silo-oriented innovations.",
+    "labels": [
+      "Lack of Holistic Approach (ORG_C01_CH06)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 80,
+    "text": "Balance between strategic/integrating approach to technology development and incremental progress.",
+    "labels": [
+      "Lack of Holistic Approach (ORG_C01_CH06)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 81,
+    "text": "No appropriate change in work processes after adopting technology",
+    "labels": [
+      "Lack of Digital Continuity (ORG_C01_CH07)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.06666666666666667,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 82,
+    "text": "Starting to adopt new technology is not always followed up.",
+    "labels": [
+      "Lack of Digital Continuity (ORG_C01_CH07)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.05,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 83,
+    "text": "Fear of a plethora of rules/riders attuned to large companies.",
+    "labels": [
+      "High Bureaucracy and Lack of Organizational Flexibility (ORG_C02_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.14285714285714285,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 84,
+    "text": "High bureaucracy",
+    "labels": [
+      "High Bureaucracy and Lack of Organizational Flexibility (ORG_C02_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 85,
+    "text": "Organizational and process changes",
+    "labels": [
+      "Need to Redesign Organizational Structures and Procedures (ORG_C02_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 86,
+    "text": "Need for re-evaluation of industrial procedures",
+    "labels": [
+      "Need to Redesign Organizational Structures and Procedures (ORG_C02_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 87,
+    "text": "The implementation of Industry 4.0 must be advocated at all organization levels, which may require the re-engineering or re-evaluation of commercial practices",
+    "labels": [
+      "Need to Redesign Organizational Structures and Procedures (ORG_C02_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.16666666666666666,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 88,
+    "text": "Ineffective processing, prioritisation and data analysis are other major issues that inhibits organisations from taking advantage of data for effective decision-making for environmental sustainability.",
+    "labels": [
+      "Ineffective Processing, Prioritization and Analysis of Data (ORG_C02_CH05)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 89,
+    "text": "Lack of practical implementations",
+    "labels": [
+      "Lack of Practical Implementation and Competency to Adopt Technologies (ORG_C03_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 90,
+    "text": "Lack of Capability in implementing/applying new industry models",
+    "labels": [
+      "Lack of Practical Implementation and Competency to Adopt Technologies (ORG_C03_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 91,
+    "text": "Lack of experience to adopt/implement new business models",
+    "labels": [
+      "Lack of Practical Implementation and Competency to Adopt Technologies (ORG_C03_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 92,
+    "text": "they want to optimize business processes between them and their vendors to improve the speed and quality",
+    "labels": [
+      "Challenges in Coordination and Alignment between External Partners (ORG_C03_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.07692307692307693,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 93,
+    "text": "Challenges in coordination/alignment of supply chain actors",
+    "labels": [
+      "Challenges in Coordination and Alignment between External Partners (ORG_C03_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 94,
+    "text": "Business partners are not able to collaborate around digital solutions",
+    "labels": [
+      "Challenges in Coordination and Alignment between External Partners (ORG_C03_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.2,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 95,
+    "text": "Lack of supplier’s flexibility to change towards sustainability",
+    "labels": [
+      "Challenges in Coordination and Alignment between External Partners (ORG_C03_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.2,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 96,
+    "text": "Underestimation of the importance of upskilling and reskilling workers",
+    "labels": [
+      "Insufficient Focus on Human Integration (ORG_C03_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0625,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 97,
+    "text": "Disproportion between technology development and social evolution",
+    "labels": [
+      "Insufficient Focus on Human Integration (ORG_C03_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.01694915254237288,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 98,
+    "text": "Lack of digital vision and strategy – absence of R&D capabilities",
+    "labels": [
+      "Lack of Research and Development (R&D) Capabilities (ORG_C03_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 99,
+    "text": "Lack of research and development team or department within the organizatio",
+    "labels": [
+      "Lack of Research and Development (R&D) Capabilities (ORG_C03_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 100,
+    "text": "Lack of research and development team",
+    "labels": [
+      "Lack of Research and Development (R&D) Capabilities (ORG_C03_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 101,
+    "text": "This is an area where collaboration between education and industry is necessary to appropriately cope with the fast pace of change within the sector",
+    "labels": [
+      "Inadequate Collaboration between Industry and University (ORG_C03_CH05)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 102,
+    "text": "challenges such as inadequate collaboration between industry and university",
+    "labels": [
+      "Inadequate Collaboration between Industry and University (ORG_C03_CH05)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 103,
+    "text": "Participants lack the ability to acquire the information and evaluate the best IoT solution",
+    "labels": [
+      "Limitations in Selecting and Validating Technological Solutions (ORG_C04_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.14285714285714285,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 104,
+    "text": "Human-machine symbiosis",
+    "labels": [
+      "Complexity in Human-Machine Interaction and Adaptation (ORG_C04_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 105,
+    "text": "Incorporation of ethics in robots/systems: Machine ethics ensures that the behavior of machines toward users (human) is morally acceptable. The need is to build artificial moral agents that can probe deeply and mimic the decision making and nature of human.",
+    "labels": [
+      "Complexity in Human-Machine Interaction and Adaptation (ORG_C04_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 106,
+    "text": "Vendor lock-in",
+    "labels": [
+      "Dependence on Technology Providers (IEC_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 107,
+    "text": "Dependence on technology providers",
+    "labels": [
+      "Dependence on Technology Providers (IEC_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 108,
+    "text": "Practical Deployment and Knowledge Transfer",
+    "labels": [
+      "Lack of Organizational Knowledge Management Structures (ORG_C04_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 109,
+    "text": "Need to establish a strong information collection, distribution, use, and management mechanism",
+    "labels": [
+      "Lack of Organizational Knowledge Management Structures (ORG_C04_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 110,
+    "text": "Increasing dependence on technology",
+    "labels": [
+      "Limitations in Managing Growing Dependence on Technology (ORG_C04_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 111,
+    "text": "Integrating new technologies into existing systems",
+    "labels": [
+      "Business and Processes Complexity (ORG_C05_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.013888888888888888,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 112,
+    "text": "Cognitive complexity, timing, and organizational complexity",
+    "labels": [
+      "Business and Processes Complexity (ORG_C05_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 113,
+    "text": "The difficult identification of competent external partners",
+    "labels": [
+      "Difficulty in Identifying Qualified Technology Partners (ORG_C05_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 114,
+    "text": "Poor knowledge of possible business solutions and technologies offered by the market",
+    "labels": [
+      "Difficulty in Identifying Qualified Technology Partners (ORG_C05_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 115,
+    "text": "value of the knowledge and know-how used by the workers must be conserved and supported during technical transformations to avoid degradation of work quality",
+    "labels": [
+      "Loss and Preservation of Skilled Labor and Know-how (ORG_C05_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 116,
+    "text": "Loss of skilled labor and know-how",
+    "labels": [
+      "Loss and Preservation of Skilled Labor and Know-how (ORG_C05_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 117,
+    "text": "Indeterminate return on investments (sanctions/inflation)",
+    "labels": [
+      "Lack of Confidence in Return on Investment (ROI) (ORG_C06_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 118,
+    "text": "Unclear Return on Investment (ROI)",
+    "labels": [
+      "Lack of Confidence in Return on Investment (ROI) (ORG_C06_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 119,
+    "text": "Industry 4.0 requires unknown duration for amortization, substantial investments, with an ambiguous success rate as well as profitability.",
+    "labels": [
+      "Lack of Confidence in Return on Investment (ROI) (ORG_C06_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 120,
+    "text": "Unclear economic benefits",
+    "labels": [
+      "Unclear Perception of Benefits From Smart Technologies (ORG_C06_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 121,
+    "text": "Unclear about the economic benefits of IoT-enabled framework",
+    "labels": [
+      "Unclear Perception of Benefits From Smart Technologies (ORG_C06_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 122,
+    "text": "Market uncertainty inhibits the market for prospective consumers",
+    "labels": [
+      "Economic Instability and Market Uncertainties (ORG_C06_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 123,
+    "text": "High market competition exacerbates challenges... intensifying the need for quick and efficient implementation",
+    "labels": [
+      "Economic Instability and Market Uncertainties (ORG_C06_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.25,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 124,
+    "text": "‘creative freedom’ for creativity and innovation",
+    "labels": [
+      "Limited Capacity for Creativity and Innovation (ORG_C07_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 125,
+    "text": "Many people have a fear of technology as they think that they will lose control, and they do not see the potential of the technology.",
+    "labels": [
+      "Fear of Embracing Radically Innovative Technologies (ORG_C07_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 126,
+    "text": "No willingness to accept the new trends",
+    "labels": [
+      "Fear of Embracing Radically Innovative Technologies (ORG_C07_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 127,
+    "text": "Absence of business models for the Industry 4.0 environment",
+    "labels": [
+      "Lack of Digital Strategy and Business Models (ORG_C07_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 128,
+    "text": "Lack of vision and strategy (roadmap)",
+    "labels": [
+      "Lack of Digital Strategy and Business Models (ORG_C07_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 129,
+    "text": "Limited market for Circular BM and innovation capacity",
+    "labels": [
+      "Lack of Innovation Capacity (ORG_C07_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 130,
+    "text": "Lack of innovation capacity",
+    "labels": [
+      "Lack of Innovation Capacity (ORG_C07_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 131,
+    "text": "Lack of visibility and success stories of I4.0 deliverables. (Limited visible deliverables)",
+    "labels": [
+      "Lack of Success Stories and Benchmark References (ORG_C07_CH05)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.2,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 132,
+    "text": "Benchmarking was a crucial factor since they needed to monitor their competitors to learn about the technologies they are using",
+    "labels": [
+      "Lack of Success Stories and Benchmark References (ORG_C07_CH05)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 133,
+    "text": "Lack of Sustainability Practices",
+    "labels": [
+      "Lack of Knowledge about Sustainability and Related Tools (E&S_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 134,
+    "text": "Lack of awareness about sustainability tools",
+    "labels": [
+      "Lack of Knowledge about Sustainability and Related Tools (E&S_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 135,
+    "text": "Ineffective Sustainability Measurement Systems",
+    "labels": [
+      "Lack of Knowledge about Sustainability and Related Tools (E&S_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 136,
+    "text": "low awareness of sustainable raw material",
+    "labels": [
+      "Lack of Knowledge about Sustainability and Related Tools (E&S_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 137,
+    "text": "There is no official evaluation standard for enterprises’ sustainability.",
+    "labels": [
+      "Lack of Knowledge about Sustainability and Related Tools (E&S_C01_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 138,
+    "text": "Weak organizational culture for sustainable practices",
+    "labels": [
+      "Lack of operational Sustainable strategies (E&S_C01_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 139,
+    "text": "Issues in planning, communication, and leadership affecting sustainable practices.",
+    "labels": [
+      "Lack of operational Sustainable strategies (E&S_C01_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 140,
+    "text": "Lack of sustainable energy adoption resist the blockchain enabled SM practices",
+    "labels": [
+      "Lack of Sustainable Energy Infrastructure (E&S_C01_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 141,
+    "text": "the negative environmental impacts of some I5.0 technologies have increased concern among the stakeholders of SCs in developing countries, which has slowed down the process of I5.0 implementation.",
+    "labels": [
+      "Concerns about Environmental Impact of Technologies (E&S_C02_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 142,
+    "text": "Blockchain requires significant energy consumption to support an enormous number of transactions.",
+    "labels": [
+      "Concerns about Environmental Impact of Technologies (E&S_C02_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.2,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 143,
+    "text": "Lack of supplier’s flexibility to change towards sustainability",
+    "labels": [
+      "Insufficient Partner Commitment to Sustainability (E&S_C02_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 144,
+    "text": "High investment and implementation cost",
+    "labels": [
+      "High Implementation and Operating Costs (ECO_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 145,
+    "text": "High initial investments",
+    "labels": [
+      "High Implementation and Operating Costs (ECO_C01_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 146,
+    "text": "High Investment for Hardware and Software",
+    "labels": [
+      "High Investment in Core Digital Technologies and Integration (ECO_C01_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 147,
+    "text": "Purchase of expensive sensors, software modules, data acquisition and storage systems.",
+    "labels": [
+      "High Investment in Core Digital Technologies and Integration (ECO_C01_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 148,
+    "text": "Heavy investment in software and infrastructure... insufficient infrastructure leads to failure in implementation.",
+    "labels": [
+      "High Investment in Core Digital Technologies and Integration (ECO_C01_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0625,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 149,
+    "text": "It is very costly to implement a cloud because of the technological infrastructure required.",
+    "labels": [
+      "High Investment in Core Digital Technologies and Integration (ECO_C01_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 150,
+    "text": "High cost of sensors and actuators to develop CPS application.",
+    "labels": [
+      "High Investment in Core Digital Technologies and Integration (ECO_C01_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.25,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 151,
+    "text": "High installation costs, high integration costs, high storage requirements.",
+    "labels": [
+      "High Investment in Core Digital Technologies and Integration (ECO_C01_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 152,
+    "text": "High energy consumptions due to activities",
+    "labels": [
+      "High Energy Consumption of Digital Systems (ECO_C01_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 153,
+    "text": "Blockchain requires significant energy consumption to support an enormous number of transactions.",
+    "labels": [
+      "High Energy Consumption of Digital Systems (ECO_C01_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 154,
+    "text": "High operational cost",
+    "labels": [
+      "High Maintenance Costs (ECO_C01_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 155,
+    "text": "High maintenance and administrative costs",
+    "labels": [
+      "High Maintenance Costs (ECO_C01_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 156,
+    "text": "High maintenance costs",
+    "labels": [
+      "High Maintenance Costs (ECO_C01_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 157,
+    "text": "Financial support and funding (e.g., tax reduction, short loans, etc.) from investors and the government play a pivotal role",
+    "labels": [
+      "Lack of Financial Resources for Digital Transformation (ECO_C01_CH05)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.14285714285714285,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 158,
+    "text": "Financial constraints are a persistent barrier",
+    "labels": [
+      "Lack of Financial Resources for Digital Transformation (ECO_C01_CH05)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.08333333333333333,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 159,
+    "text": "Lack of Investment in Process Management and Governance",
+    "labels": [
+      "Lack of Investment in Process Management and Governance (ECO_C01_CH06)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 160,
+    "text": "Investment in prototyping collaborative robots",
+    "labels": [
+      "Investment in Prototyping (ECO_C01_CH07)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 161,
+    "text": "High investment is required to build prototypes that can work safely and effectively with humans",
+    "labels": [
+      "Investment in Prototyping (ECO_C01_CH07)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 162,
+    "text": "Training and hiring skilled workers can also be costly",
+    "labels": [
+      "High Training Costs (ECO_C02_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 163,
+    "text": "demands significant investment in training and potentially rehiring.",
+    "labels": [
+      "High Training Costs (ECO_C02_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 164,
+    "text": "High training costs.",
+    "labels": [
+      "High Training Costs (ECO_C02_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 165,
+    "text": "Lack of budget and financial tools for education, R&D, and digital operations.",
+    "labels": [
+      "Lack of Financial Support for Research and Development (R&D) (ECO_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 166,
+    "text": "Investment in Cost-Benefit Assessment",
+    "labels": [
+      "Cost-benefit Assessment (ECO_C02_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 167,
+    "text": "Lack of government incentives",
+    "labels": [
+      "Lack of Government Incentives and Support (R&L_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 168,
+    "text": "Lack of government support and incentives",
+    "labels": [
+      "Lack of Government Incentives and Support (R&L_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 169,
+    "text": "Lack of government support and subsidies",
+    "labels": [
+      "Lack of Government Incentives and Support (R&L_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 170,
+    "text": "Lack of government supports for digitalization",
+    "labels": [
+      "Lack of Government Incentives and Support (R&L_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 171,
+    "text": "Access to foreign currency is becoming a barrier for possible incoming tech companies that could provide technologies and know-how",
+    "labels": [
+      "Currency Barriers to Technology Entry (R&L_C01_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 172,
+    "text": "Limited availability of advanced technologies",
+    "labels": [
+      "Limited Access to Advanced Technologies (R&L_C01_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 173,
+    "text": "Legal and Contractual Uncertainty",
+    "labels": [
+      "Lack of Legal and Contractual Structures (R&L_C02_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 174,
+    "text": "Regulatory obstacles",
+    "labels": [
+      "Lack of Legal and Contractual Structures (R&L_C02_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.2,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 175,
+    "text": "Several complex legal issues",
+    "labels": [
+      "Lack of Legal and Contractual Structures (R&L_C02_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 176,
+    "text": "Excessive bureaucracy and taxation in the country",
+    "labels": [
+      "Excessive Bureaucracy and Tax Burden (R&L_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 177,
+    "text": "High bureaucracy level and inflexibility of governmental regulations",
+    "labels": [
+      "Excessive Bureaucracy and Tax Burden (R&L_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 178,
+    "text": "Low government inspection and control",
+    "labels": [
+      "Lack of Government Inspection and Control (R&L_C03_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 179,
+    "text": "There is little government supervision of blockchain adoption",
+    "labels": [
+      "Lack of Government Inspection and Control (R&L_C03_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 180,
+    "text": "absence regulatory frameworks and clear compliance structures",
+    "labels": [
+      "Lack of Regulatory Frameworks and Compliance Structures (R&L_C03_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 181,
+    "text": "Providing incentives for employees helps to retain skilled and motivated staff, which is essential for the success and long-term viability of quality initiatives.",
+    "labels": [
+      "Lack of Rewards and Employee Motivation (H&S_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 182,
+    "text": "Resistance to organizational and process changes.",
+    "labels": [
+      "Organizational and Cultural Resistance (H&S_C01_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 183,
+    "text": "Lack of digital and innovative culture in the organization.",
+    "labels": [
+      "Organizational and Cultural Resistance (H&S_C01_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.05263157894736842,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 184,
+    "text": "Old people reject innovations because they are fearful to deal with change.",
+    "labels": [
+      "Organizational and Cultural Resistance (H&S_C01_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 185,
+    "text": "No willingness to accept the new trends.",
+    "labels": [
+      "Organizational and Cultural Resistance (H&S_C01_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.125,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 186,
+    "text": "Lack of continuous improvement culture",
+    "labels": [
+      "Lack of Continuous Improvement Culture (H&S_C01_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 187,
+    "text": "People’s culture: they start sabotaging ideas.",
+    "labels": [
+      "Fear of Cultural Change (H&S_C01_CH04)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 188,
+    "text": "Difficulties in process adaptation",
+    "labels": [
+      "Difficulties in Process Adaptation (H&S_C01_CH05)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 189,
+    "text": "Reluctance to getting involved in digitization projects.",
+    "labels": [
+      "Difficulties in Process Adaptation (H&S_C01_CH05)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 190,
+    "text": "Acceptance of restructuring",
+    "labels": [
+      "Difficulties in Process Adaptation (H&S_C01_CH05)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 191,
+    "text": "Workers have the fear that they will lose their jobs due to automation",
+    "labels": [
+      "Fear of Structural Unemployment (H&S_C01_CH06)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 192,
+    "text": "The fear in the mind of the employee that the shift to Industry 4.0 will remove them from the job.",
+    "labels": [
+      "Fear of Structural Unemployment (H&S_C01_CH06)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 193,
+    "text": "Difficulty to establish a culture of trust with business partners",
+    "labels": [
+      "Cultural Differences between Partners (H&S_C01_CH07)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 194,
+    "text": "Different stakeholder cultures make it difficult for them to coordinate blockchain adoption.",
+    "labels": [
+      "Cultural Differences between Partners (H&S_C01_CH07)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 195,
+    "text": "Lack of awareness of technology",
+    "labels": [
+      "Lack of Digital Education and Culture (H&S_C02_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.1111111111111111,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 196,
+    "text": "Inadequate digital culture",
+    "labels": [
+      "Lack of Digital Education and Culture (H&S_C02_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 197,
+    "text": "In-depth knowledge and general skills in specific disciplines",
+    "labels": [
+      "Lack of Specialized Skills and Technical Expertise (H&S_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 198,
+    "text": "Need for skills enhancement",
+    "labels": [
+      "Lack of Specialized Skills and Technical Expertise (H&S_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 199,
+    "text": "Insufficient talent. Difficulty in finding human talent with the capacity to develop analytical algorithms.",
+    "labels": [
+      "Lack of Specialized Skills and Technical Expertise (H&S_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 200,
+    "text": "Lack of employee training programs",
+    "labels": [
+      "Lack of Training Programs (H&S_C02_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 201,
+    "text": "Training operators – The need to train operators to handle new technologies.",
+    "labels": [
+      "Lack of Training Programs (H&S_C02_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 202,
+    "text": "Employees are not adequately trained to handle new technologies.",
+    "labels": [
+      "Lack of Training Programs (H&S_C02_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 203,
+    "text": "Implementation of Industry 4.0 will require the manufacturing firm to manage employee anxiety and unrest.",
+    "labels": [
+      "Managing Psychosocial Stress and Employee Anxiety (H&S_C03_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 204,
+    "text": "Uncertain impact on working life",
+    "labels": [
+      "Uncertain Impact on Working Life (H&S_C03_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 205,
+    "text": "Lack of integration of company areas",
+    "labels": [
+      "Lack of Integration and Communication between Company Departments (H&S_C04_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 206,
+    "text": "Participants with limited trust in each other",
+    "labels": [
+      "Lack of Cooperation and Trust between Business Partners (H&S_C04_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 207,
+    "text": "Business partners are not able to collaborate around digital solutions.",
+    "labels": [
+      "Lack of Cooperation and Trust between Business Partners (H&S_C04_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 208,
+    "text": "The trustworthiness of the orchestrator",
+    "labels": [
+      "Lack of Cooperation and Trust between Business Partners (H&S_C04_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 209,
+    "text": "Lack structured approaches to share knowledge internally",
+    "labels": [
+      "Lack of knowledge-sharing methodology and practices​ (H&S_C04_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 210,
+    "text": "Service providers are not fully confident about their solutions",
+    "labels": [
+      "Lack of Maturity and Confidence of Service Providers (IEC_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 211,
+    "text": "The maturity of the  vendor and training ecosystem was found to be an especially relevant environmental factor for SMEs",
+    "labels": [
+      "Lack of Maturity and Confidence of Service Providers (IEC_C01_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 212,
+    "text": "Absence of Adequate Technology Provider",
+    "labels": [
+      "Absence of Adequate Technology or Provider (IEC_C01_CH02)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.0,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 213,
+    "text": "Inadequate services from providers",
+    "labels": [
+      "Limited External Provider Support Capacity (IEC_C01_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 214,
+    "text": "providers are not fully equipped and depend on someone else",
+    "labels": [
+      "Limited External Provider Support Capacity (IEC_C01_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 215,
+    "text": "Services and support can be provided by one agency or one-stop centre so that we can get all the information at one stop.",
+    "labels": [
+      "Limited External Provider Support Capacity (IEC_C01_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 216,
+    "text": "High costs of consultancy in the field of digitization of processes",
+    "labels": [
+      "High Consultancy Costs (IEC_C02_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 217,
+    "text": "dependence on software providers",
+    "labels": [
+      "Dependence on Technology Providers (IEC_C02_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 218,
+    "text": "Adding additional scopes of work… causes unforeseen costs",
+    "labels": [
+      "Inadequate Project Planning and Scope Management (IEC_C03_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 219,
+    "text": "Project delays… exceeding several times the projected completion time",
+    "labels": [
+      "Inadequate Project Planning and Scope Management (IEC_C03_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 220,
+    "text": "Blurred boundary between Proof of concept  and the actual project",
+    "labels": [
+      "Inadequate Project Planning and Scope Management (IEC_C03_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 221,
+    "text": "Management doesn’t free up time for the employees to delve deeper into this technology",
+    "labels": [
+      "Inadequate Project Planning and Scope Management (IEC_C03_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.01098901098901099,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 222,
+    "text": "Deployment time",
+    "labels": [
+      "Inadequate Project Planning and Scope Management (IEC_C03_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.05,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 223,
+    "text": "Too little time to conduct the project",
+    "labels": [
+      "Inadequate Time and Resource Allocation (IEC_C03_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 224,
+    "text": "Lack of frameworks for Training",
+    "labels": [
+      "Lack of Standardized Guidelines for Worker Engagement and Training  (IEC_C03_CH03)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.16666666666666666,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 225,
+    "text": "Lack of models and tools",
+    "labels": [
+      "Lack of Implementation Models and Tools (IEC_C03_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.02040816326530612,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 226,
+    "text": "Lack of a digital business model and clear framework for implementing Industry 4.0",
+    "labels": [
+      "Lack of Implementation Models and Tools (IEC_C03_CH04)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.0,
+    "MRR": 0.012048192771084338,
+    "hit1": 0,
+    "hit3": 0
+  },
+  {
+    "id": 227,
+    "text": "Conflict between agile management and a traditional approach",
+    "labels": [
+      "Complexity in Project Methodology Alignment (IEC_C03_CH05)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 228,
+    "text": "Lack of clarity of who the internal stakeholders are",
+    "labels": [
+      "Lack of Clarity about Internal Stakeholders (IEC_C04_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 229,
+    "text": "Difficulties in defining stakeholders’ roles",
+    "labels": [
+      "Lack of Clarity about Internal Stakeholders (IEC_C04_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.5,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 230,
+    "text": "Difficulties in achieving a common understanding of the project of the stakeholders",
+    "labels": [
+      "Lack of Shared Understanding among Stakeholders (IEC_C04_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 231,
+    "text": "Managing user feedbacks",
+    "labels": [
+      "Challenges in Managing User Feedback (IEC_C04_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 232,
+    "text": "We put our MES to run without giving proper training to our employees. Because of this, the company almost stopped. It was chaos!",
+    "labels": [
+      "Inadequate Training During Implementation (IEC_C05_CH01)"
+    ],
+    "P1": 0.0,
+    "R1": 0.0,
+    "F1_1": 0.0,
+    "P3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "hit1": 0,
+    "hit3": 1
+  },
+  {
+    "id": 233,
+    "text": "Inadequate Training during implementation",
+    "labels": [
+      "Inadequate Training During Implementation (IEC_C05_CH01)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 234,
+    "text": "fear of failed implementation",
+    "labels": [
+      "Fear of Failed Implementation (IEC_C05_CH02)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  },
+  {
+    "id": 235,
+    "text": "Same information stored with different identifiers in same or different systems",
+    "labels": [
+      "Data Redundancy and Inconsistent Identifiers (IEC_C05_CH03)"
+    ],
+    "P1": 1.0,
+    "R1": 1.0,
+    "F1_1": 1.0,
+    "P3": 0.3333333333333333,
+    "MRR": 1.0,
+    "hit1": 1,
+    "hit3": 1
+  }
+]
